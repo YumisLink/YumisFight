@@ -1,0 +1,9 @@
+{
+  "parent": "yumis_dungeon_and_fight:block/pie",
+  "textures": {
+    "particle": "yumis_dungeon_and_fight:block/apricot_pie_top",
+    "bottom": "yumis_dungeon_and_fight:block/apricot_pie_bottom",
+    "side": "yumis_dungeon_and_fight:block/apricot_pie_side",
+    "top": "yumis_dungeon_and_fight:block/apricot_pie_top"
+  }
+}

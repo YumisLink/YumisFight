@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:spruce_trapdoor",
+    "_": "minecraft:spruce_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:spruce_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "yumis_dungeon_and_fight:block/jujube_moon_cake"
+    },
+    "bites=1": {
+      "model": "yumis_dungeon_and_fight:block/jujube_moon_cake_slice1"
+    },
+    "bites=2": {
+      "model": "yumis_dungeon_and_fight:block/jujube_moon_cake_slice2"
+    },
+    "bites=3": {
+      "model": "yumis_dungeon_and_fight:block/jujube_moon_cake_slice3"
+    }
+  }
+}

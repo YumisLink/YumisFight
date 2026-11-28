@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "yumis_dungeon_and_fight:raw_beating_melons_moon_cake",
+  "experience": 0.35,
+  "cookingtime": 200,
+  "result": {
+    "id": "yumis_dungeon_and_fight:beating_melons_moon_cake",
+    "count": 1
+  }
+}

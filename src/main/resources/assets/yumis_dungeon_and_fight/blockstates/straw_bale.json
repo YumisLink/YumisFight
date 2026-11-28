@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "yumis_dungeon_and_fight:block/straw_bale_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "yumis_dungeon_and_fight:block/straw_bale"
+    },
+    "axis=z": {
+      "model": "yumis_dungeon_and_fight:block/straw_bale_horizontal",
+      "x": 90
+    }
+  }
+}

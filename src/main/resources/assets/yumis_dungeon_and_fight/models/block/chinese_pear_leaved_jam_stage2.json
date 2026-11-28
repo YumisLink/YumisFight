@@ -1,0 +1,7 @@
+{
+  "parent": "yumis_dungeon_and_fight:custom/jam2",
+  "textures": {
+    "0": "yumis_dungeon_and_fight:block/chinese_pear_leaved_jam",
+    "particle": "yumis_dungeon_and_fight:block/chinese_pear_leaved_jam"
+  }
+}

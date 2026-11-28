@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  #",
+    " # ",
+    "   "
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:golden_pure_sheep_horn_honey_cookie"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:spoon",
+    "count": 9
+  }
+}

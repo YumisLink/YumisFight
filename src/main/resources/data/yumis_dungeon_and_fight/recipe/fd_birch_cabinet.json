@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:birch_trapdoor",
+    "_": "minecraft:birch_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:birch_cabinet",
+    "count": 1
+  }
+}

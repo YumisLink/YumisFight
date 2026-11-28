@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "yumis_dungeon_and_fight:grape",
+  "experience": 0.1,
+  "cookingtime": 100,
+  "result": {
+    "id": "yumis_dungeon_and_fight:dried_grape",
+    "count": 1
+  }
+}

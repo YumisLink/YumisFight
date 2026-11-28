@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:jungle_trapdoor",
+    "_": "minecraft:jungle_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:jungle_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "facing=down,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half",
+      "x": 180
+    },
+    "facing=up,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half"
+    },
+    "facing=north,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half",
+      "x": 90
+    },
+    "facing=south,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,paired=false": {
+      "model": "yumis_dungeon_and_fight:block/tatami_half",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_even",
+      "x": 180
+    },
+    "facing=up,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_odd"
+    },
+    "facing=north,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_even",
+      "x": 90
+    },
+    "facing=south,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_odd",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_even",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,paired=true": {
+      "model": "yumis_dungeon_and_fight:block/tatami_odd",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

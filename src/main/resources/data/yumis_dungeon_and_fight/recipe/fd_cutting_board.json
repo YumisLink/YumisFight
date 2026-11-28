@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "/##",
+    "/##"
+  ],
+  "key": {
+    "#": "minecraft:oak_planks",
+    "/": "minecraft:stick"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:cutting_board",
+    "count": 1
+  }
+}

@@ -39,7 +39,8 @@
 | 练功房、材料来源与循环刷新 | `modules/dungeons/api/PracticeRoom.java`、`content/PracticeLayouts.java`、`application/PracticeEncounterService.java`；客户端入口为 `dungeons/client/DungeonPage.java`，金币与公共掉落由 `modules/economy/api/RewardRules.java` 结算 |
 | 引路石、引路台与地狱+ | `modules/dungeons/api/Waystone.java`、`WaystoneRules.java`；流程在 `application/WaystoneService.java`，参数在 `rules/catalog.json` 的 `waystones`；分阶宝箱在 `rules/chests.json` |
 | 工业设备、配方、科技与结算 | `modules/industry/api/DeviceType.java`、`IndustrialRules.java`、`IndustrialRecipe.java`、`IndustrialTechnology.java`；机器／产线／传送带物流在 `platform/`；传送带放置与连接为 `platform/ConveyorConnections.java`、`ConveyorRoute.java`，客户端选点／寻路为 `industry/client/ConveyorPlacementClient.java`、`ConveyorPathfinder.java`，扣料与批量建造为 `application/ConveyorConstructionService.java` |
-| 副职业、经验与奖励 | `modules/professions/api/ProfessionCatalog.java`、`ProfessionRules.java`、`ProfessionRewards.java`；炼金配方与效果定义为 `AlchemyPotions.java`；道具品质接入在 `bootstrap/ProfessionItemDisplay.java`，统一消费 `economy/api/ItemRarity.java`；本机判定在客户端 `professions/client/ProfessionClient.java`、`AlchemyClient.java`，事实保存与管理奖励在 `application/ProfessionService.java` |
+| 副职业、经验与奖励 | `modules/professions/api/ProfessionCatalog.java`、`ProfessionRules.java`、`ProfessionRewards.java`；炼金配方与效果定义为 `AlchemyPotions.java`；道具品质接入在 `bootstrap/ProfessionItemDisplay.java`，统一消费 `economy/api/ItemRarity.java`；本机判定在客户端 `professions/client/ProfessionClient.java`、`AlchemyClient.java`，事实保存与管理奖励在 `application/ProfessionService.java`；烹饪经验结算见 [烹饪栏目](#烹饪栏目) |
+| 烹饪栏目 | 独立创造栏 `AYD-烹饪` 在 `bootstrap/CreativeCatalog.java`；制作源 `tools/kitchen_content.json`、生成器 `tools/build_kitchen_content.py`，注册与作物在 `professions/platform/KitchenContent.java`、`KitchenCropBlock.java`；厨具与容器 `KitchenCookingPot*`／`KitchenCuttingBoard*`／`KitchenJuicer*`／`KitchenSkillet*`／`KitchenStoveBlock`／`KitchenContainerBlock*`，菜肴与甜点 `KitchenPieBlock`／`KitchenCakeBlock`／`KitchenFeastBlock`，食物效果 `KitchenEffects.java`，配方表 `KitchenStationRecipes.java`；制作说明见 [烹饪内容](创作指南/烹饪内容.md)，素材署名见 [CREDITS](../CREDITS.md) |
 | 库存、容器、接收与事务 | `modules/inventory/api/InventoryOperations.java`、`InventoryEdits.java`、`InventoryPacking.java`、`InventoryIntake.java`；事务在 `application/InventoryTransactions.java` |
 | 通货、掉落、出售与分解 | `modules/economy/api/CurrencyRules.java`、`RewardRules.java`、`ChestRewards.java`、`RewardPorts.java`、`AutoSellRule.java`（获得时自动出售的规则匹配）；无人值守世界物品收取／抛出用 `WorldItemTransfers.java`；本机操作在客户端 `economy/client/EconomyActions.java`，自动出售监视在 `economy/client/AutoSellClient.java`（本机配置 `AutoSellSettings.java`，出售页二级配置），事实保存与世界投影在 `application/` |
 | 赫拉迪姆方块、工艺精华与固定宝石 | `modules/equipment/api/CraftingEssences.java`、`Gemstones.java`、`EquipmentChanges.java`；资源制作源 `tools/equipment_currency_resources.py`，效果定义见装备规则，通货登记与击败投放仍经 `CurrencyRules`；管理指令 `/ydnf craft <玩家> <工艺ID> [百分比]`（强制向手持装备写入工艺，分位仅对带区间的词条生效）见 `equipment/application/EquipmentCommands.java` |
@@ -85,3 +86,7 @@
 | 物品清单与编辑网站 | `tools/item-catalog/`；客户端采集入口为 `src/client/java/cn/yumis/fight/verification/ItemCatalogExport.java` |
 | 既有玩家资料与演出术语 | `playerread/`，按需参考，不作为开发后自动维护项 |
 | 临时文件与验证产物 | `temp/`，不提交、不上传 |
+
+## 烹饪栏目
+
+烹饪内容单独成栏：创造模式物品栏里的 `AYD-烹饪` 集中登记全部烹饪物品与方块；数据、生成器与手写方块类的分工见 [烹饪内容](创作指南/烹饪内容.md)。素材署名统一放在 [CREDITS](../CREDITS.md)，文档与界面中的来源说明统一写作「烹饪」。

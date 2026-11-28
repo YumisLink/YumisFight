@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_farmland",
+  "textures": {
+    "particle": "yumis_dungeon_and_fight:block/rich_soil",
+    "dirt": "yumis_dungeon_and_fight:block/rich_soil",
+    "top": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+  }
+}

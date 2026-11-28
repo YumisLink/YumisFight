@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:jujube_filling",
+    "minecraft:milk_bucket",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:raw_jujube_moon_cake",
+    "count": 1
+  }
+}

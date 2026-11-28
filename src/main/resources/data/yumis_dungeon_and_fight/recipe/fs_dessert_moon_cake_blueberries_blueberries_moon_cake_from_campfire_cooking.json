@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": "yumis_dungeon_and_fight:raw_blueberries_moon_cake",
+  "experience": 0.35,
+  "cookingtime": 600,
+  "result": {
+    "id": "yumis_dungeon_and_fight:blueberries_moon_cake",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:cooked_rice",
+    "yumis_dungeon_and_fight:hamimelon"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:hamimelon_rice_dumpling",
+    "count": 1
+  }
+}

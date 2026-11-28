@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cooked_beef",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:barbecue_stick",
+    "count": 1
+  }
+}

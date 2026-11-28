@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:blueberries_filling",
+    "minecraft:milk_bucket",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:raw_blueberries_moon_cake",
+    "count": 1
+  }
+}

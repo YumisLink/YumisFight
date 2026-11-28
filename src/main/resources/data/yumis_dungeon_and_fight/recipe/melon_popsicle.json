@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " mm",
+    "imm",
+    "-i "
+  ],
+  "key": {
+    "-": "minecraft:stick",
+    "i": "minecraft:ice",
+    "m": "minecraft:melon_slice"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:melon_popsicle",
+    "count": 1
+  }
+}

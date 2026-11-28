@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sweet_berries",
+    "minecraft:honey_bottle",
+    "minecraft:sweet_berries",
+    "minecraft:sweet_berries",
+    "yumis_dungeon_and_fight:smoked_ham",
+    "minecraft:sweet_berries",
+    "yumis_dungeon_and_fight:cooked_rice",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:cooked_rice"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:honey_glazed_ham_block",
+    "count": 1
+  }
+}

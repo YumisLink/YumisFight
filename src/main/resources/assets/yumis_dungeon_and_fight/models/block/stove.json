@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "side": "yumis_dungeon_and_fight:block/stove_side",
+    "front": "yumis_dungeon_and_fight:block/stove_front",
+    "bottom": "yumis_dungeon_and_fight:block/stove_bottom",
+    "top": "yumis_dungeon_and_fight:block/stove_top"
+  }
+}

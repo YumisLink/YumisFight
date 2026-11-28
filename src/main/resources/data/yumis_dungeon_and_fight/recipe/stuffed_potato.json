@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:baked_potato",
+    "minecraft:cooked_beef",
+    "minecraft:milk_bucket"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:stuffed_potato",
+    "count": 1
+  }
+}

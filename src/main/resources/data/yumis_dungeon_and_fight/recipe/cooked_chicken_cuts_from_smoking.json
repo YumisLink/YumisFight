@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "yumis_dungeon_and_fight:chicken_cuts",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "result": {
+    "id": "yumis_dungeon_and_fight:cooked_chicken_cuts",
+    "count": 1
+  }
+}

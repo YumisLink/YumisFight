@@ -1,0 +1,7 @@
+{
+  "parent": "yumis_dungeon_and_fight:custom/moon_cake_3",
+  "textures": {
+    "0": "yumis_dungeon_and_fight:block/golden_pure_sheep_horn_honey_moon_cake",
+    "particle": "yumis_dungeon_and_fight:block/golden_pure_sheep_horn_honey_moon_cake"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:baked_potato",
+    "minecraft:cooked_beef",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:onion",
+    "yumis_dungeon_and_fight:cooked_rice"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:steak_and_potatoes",
+    "count": 1
+  }
+}

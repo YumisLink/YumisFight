@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:taiga",
+    "minecraft:meadow"
+  ],
+  "features": "yumis_dungeon_and_fight:wild_onions",
+  "step": "vegetal_decoration"
+}

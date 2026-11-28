@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "yumis_dungeon_and_fight:block/straw_bale_side",
+    "end": "yumis_dungeon_and_fight:block/straw_bale_end"
+  }
+}

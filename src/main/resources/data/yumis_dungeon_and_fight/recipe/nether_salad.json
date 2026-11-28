@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:crimson_fungus",
+    "minecraft:warped_fungus",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:nether_salad",
+    "count": 1
+  }
+}

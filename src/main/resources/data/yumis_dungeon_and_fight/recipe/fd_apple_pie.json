@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "aaa",
+    "xOx"
+  ],
+  "key": {
+    "#": "minecraft:wheat",
+    "O": "yumis_dungeon_and_fight:pie_crust",
+    "a": "minecraft:apple",
+    "x": "minecraft:sugar"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:apple_pie",
+    "count": 1
+  }
+}

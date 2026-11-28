@@ -1,0 +1,7 @@
+{
+  "parent": "yumis_dungeon_and_fight:custom/jam0",
+  "textures": {
+    "0": "yumis_dungeon_and_fight:block/jujube_jam",
+    "particle": "yumis_dungeon_and_fight:block/jujube_jam"
+  }
+}

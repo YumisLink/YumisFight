@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "yumis_dungeon_and_fight:blueberries_moon_cake",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "yumis_dungeon_and_fight:blueberries_moon_cake",
+              "properties": {
+                "bites": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

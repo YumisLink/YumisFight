@@ -159,6 +159,7 @@ public final class ProfessionRewards {
     }
     /** 制作结果按材质/命名归类；同一件只归一条线，避免一次操作双倍经验。 */
     private static String craftProfession(String item){
+        if(cn.yumis.fight.modules.professions.platform.KitchenContent.DISH_IDS.contains(item))return "cook";
         if(HERBS.contains(item))return "farmer";
         if(ORES.contains(item))return "miner";
         if(ELIXIRS.contains(item))return "alchemist";
@@ -208,7 +209,7 @@ public final class ProfessionRewards {
                     for(var raw:event.getAsJsonArray("blocks")){
                         var row=raw.getAsJsonObject();
                         var state=BlockState.CODEC.parse(JsonOps.INSTANCE,row.get("state")).getOrThrow();
-                        String p=mature(state)?"farmer":ore(state)?"miner":null;
+                        String p=mature(state)?"farmer":ore(state)?"miner":wild(state)?"farmer":null;
                         if(p==null)continue;
                         award.accept(p,ProfessionCatalog.require(p).operationExperience());
                         int level=changes.get(p).level();
@@ -219,12 +220,13 @@ public final class ProfessionRewards {
                     }
                 }else{
                     var state=BlockState.CODEC.parse(JsonOps.INSTANCE,event.get("state")).getOrThrow();
-                    profession=mature(state)?"farmer":ore(state)?"miner":null;
+                    profession=mature(state)?"farmer":ore(state)?"miner":wild(state)?"farmer":null;
                 }
             }
             case "craft"->profession=craftProfession(event.get("item").getAsString());
-            case "smelt"->{if(COOKED.contains(event.get("item").getAsString()))profession="cook";}
+            case "smelt"->{var item=event.get("item").getAsString();if(COOKED.contains(item)||cn.yumis.fight.modules.professions.platform.KitchenContent.DISH_IDS.contains(item))profession="cook";}
             case "brew"->profession="alchemist";
+            case "cook"->profession="cook";
             case "enchant"->profession="inscription";
             case "fishing","lava","void"->{
                 int level=source.apply("fisherman").level(),catches=rodCatches(hands);
@@ -249,6 +251,9 @@ public final class ProfessionRewards {
             else if(kind.equals("smelt")&&random.nextDouble()<ProfessionBonuses.cookingYieldChance(level)&&event.has("output")){var first=InventoryEdits.decode(player,event.get("output"));if(!first.isEmpty())drops.add(new ItemStack(first.getItem(),1));}
         }
         return new Result(Map.copyOf(changes),List.copyOf(drops));
+    }
+    private static boolean wild(BlockState state){
+        return cn.yumis.fight.modules.professions.platform.KitchenContent.WILD_IDS.contains(BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath());
     }
     private static void addMergedDrop(List<ItemStack> drops,ItemStack stack){
         for(var existing:drops){

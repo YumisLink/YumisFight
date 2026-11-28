@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": "yumis_dungeon_and_fight:salmon_slice",
+  "experience": 0.35,
+  "cookingtime": 600,
+  "result": {
+    "id": "yumis_dungeon_and_fight:cooked_salmon_slice",
+    "count": 1
+  }
+}

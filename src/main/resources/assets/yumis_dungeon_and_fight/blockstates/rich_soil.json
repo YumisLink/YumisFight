@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "yumis_dungeon_and_fight:block/rich_soil"
+      },
+      {
+        "model": "yumis_dungeon_and_fight:block/rich_soil",
+        "y": 90
+      },
+      {
+        "model": "yumis_dungeon_and_fight:block/rich_soil",
+        "y": 180
+      },
+      {
+        "model": "yumis_dungeon_and_fight:block/rich_soil",
+        "y": 270
+      }
+    ]
+  }
+}

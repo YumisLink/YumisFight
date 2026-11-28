@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:cooked_chicken",
+    "yumis_dungeon_and_fight:cabbage",
+    "minecraft:carrot"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:chicken_sandwich",
+    "count": 1
+  }
+}

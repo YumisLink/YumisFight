@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ccc",
+    "mmm",
+    "xOx"
+  ],
+  "key": {
+    "O": "yumis_dungeon_and_fight:pie_crust",
+    "c": "minecraft:cocoa_beans",
+    "m": "minecraft:milk_bucket",
+    "x": "minecraft:sugar"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:chocolate_pie",
+    "count": 1
+  }
+}

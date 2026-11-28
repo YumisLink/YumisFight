@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:september_melon_filling",
+    "minecraft:milk_bucket",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:raw_september_melon_moon_cake",
+    "count": 1
+  }
+}

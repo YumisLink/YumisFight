@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:baked_potato",
+    "minecraft:milk_bucket",
+    "minecraft:baked_potato",
+    "minecraft:cooked_mutton",
+    "minecraft:cooked_mutton",
+    "minecraft:cooked_mutton",
+    "yumis_dungeon_and_fight:onion",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:onion"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:shepherds_pie_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "moisture=0": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=1": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=2": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=3": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=4": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=5": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=6": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland"
+    },
+    "moisture=7": {
+      "model": "yumis_dungeon_and_fight:block/rich_soil_farmland_moist"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "yumis_dungeon_and_fight:block/rice_bag_top",
+    "down": "yumis_dungeon_and_fight:block/rice_bag_bottom",
+    "up": "yumis_dungeon_and_fight:block/rice_bag_top",
+    "north": "yumis_dungeon_and_fight:block/rice_bag_side_tied",
+    "south": "yumis_dungeon_and_fight:block/rice_bag_side_tied",
+    "east": "yumis_dungeon_and_fight:block/rice_bag_side",
+    "west": "yumis_dungeon_and_fight:block/rice_bag_side"
+  }
+}

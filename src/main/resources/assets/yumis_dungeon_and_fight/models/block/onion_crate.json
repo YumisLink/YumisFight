@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "yumis_dungeon_and_fight:block/onion_crate_side",
+    "bottom": "yumis_dungeon_and_fight:block/crate_bottom",
+    "top": "yumis_dungeon_and_fight:block/onion_crate_top"
+  }
+}

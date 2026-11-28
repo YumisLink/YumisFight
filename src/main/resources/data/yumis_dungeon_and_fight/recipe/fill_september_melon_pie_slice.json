@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:september_melon_pie"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:september_melon_pie_slice",
+    "count": 4
+  }
+}

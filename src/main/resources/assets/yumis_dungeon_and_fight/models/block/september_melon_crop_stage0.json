@@ -1,0 +1,10 @@
+{
+  "parent": "yumis_dungeon_and_fight:custom/holboellia_latifolia_stage0",
+  "textures": {
+    "all": "yumis_dungeon_and_fight:block/teng_man_jia_",
+    "particle": "yumis_dungeon_and_fight:block/teng_man_jia_",
+    "0": "yumis_dungeon_and_fight:block/teng_man_jia_",
+    "1": "yumis_dungeon_and_fight:block/ba_yue_gua_teng_man_ding_bu_",
+    "2": "yumis_dungeon_and_fight:block/ba_yue_gua_teng_man_ce_mian_1"
+  }
+}

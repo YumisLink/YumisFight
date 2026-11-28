@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:holboellia_latifolia"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:holboellia_latifolia_crate",
+    "count": 1
+  }
+}

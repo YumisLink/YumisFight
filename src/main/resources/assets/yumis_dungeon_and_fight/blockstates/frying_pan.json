@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,support=false": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 180
+    },
+    "facing=north,support=true": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 180
+    },
+    "facing=east,support=false": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 270
+    },
+    "facing=east,support=true": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 270
+    },
+    "facing=south,support=false": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 0
+    },
+    "facing=south,support=true": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 0
+    },
+    "facing=west,support=false": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 90
+    },
+    "facing=west,support=true": {
+      "model": "yumis_dungeon_and_fight:block/frying_pan",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#x#",
+    "aoa",
+    "xbx"
+  ],
+  "key": {
+    "#": "minecraft:honey_bottle",
+    "a": "yumis_dungeon_and_fight:golden_pure_sheep_horn_honey_slice",
+    "x": "minecraft:sugar",
+    "o": "yumis_dungeon_and_fight:glutinous_rice",
+    "b": "minecraft:wheat"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:golden_pure_sheep_horn_honey_flavor_golden_pure_sheep_horn_honey",
+    "count": 1
+  }
+}

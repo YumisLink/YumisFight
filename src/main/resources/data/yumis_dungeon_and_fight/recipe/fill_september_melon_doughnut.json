@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "yumis_dungeon_and_fight:september_melon"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:september_melon_doughnut",
+    "count": 2
+  }
+}

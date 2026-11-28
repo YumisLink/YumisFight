@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sss",
+    "sss",
+    "mOm"
+  ],
+  "key": {
+    "O": "yumis_dungeon_and_fight:pie_crust",
+    "m": "minecraft:milk_bucket",
+    "s": "minecraft:sweet_berries"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:sweet_berry_cheesecake",
+    "count": 1
+  }
+}

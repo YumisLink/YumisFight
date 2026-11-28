@@ -1,0 +1,45 @@
+{
+  "parent": "block/cake",
+  "textures": {
+    "particle": "yumis_dungeon_and_fight:block/green_plum_cake_side",
+    "bottom": "yumis_dungeon_and_fight:block/green_plum_cake_bottom",
+    "top": "yumis_dungeon_and_fight:block/green_plum_cake_top",
+    "side": "yumis_dungeon_and_fight:block/green_plum_cake_side",
+    "inside": "yumis_dungeon_and_fight:block/green_plum_cake_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        9,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bottom",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#inside"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}

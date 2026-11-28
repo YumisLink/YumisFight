@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cOb",
+    "ax ",
+    "   "
+  ],
+  "key": {
+    "a": "minecraft:ice",
+    "c": "minecraft:bowl",
+    "x": "minecraft:sugar",
+    "O": "yumis_dungeon_and_fight:litchi_slice",
+    "b": "minecraft:milk_bucket"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:litchi_ice_cream",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:oak_trapdoor",
+    "_": "minecraft:oak_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:oak_cabinet",
+    "count": 1
+  }
+}

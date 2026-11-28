@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:acacia_trapdoor",
+    "_": "minecraft:acacia_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:acacia_cabinet",
+    "count": 1
+  }
+}

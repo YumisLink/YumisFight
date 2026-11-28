@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "aaa",
+    "xbx"
+  ],
+  "key": {
+    "#": "minecraft:wheat",
+    "a": "yumis_dungeon_and_fight:blueberries",
+    "x": "minecraft:sugar",
+    "b": "minecraft:milk_bucket"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:blueberries_pie",
+    "count": 1
+  }
+}

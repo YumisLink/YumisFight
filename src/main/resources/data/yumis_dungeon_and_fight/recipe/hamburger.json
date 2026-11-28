@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "yumis_dungeon_and_fight:beef_patty",
+    "yumis_dungeon_and_fight:cabbage",
+    "yumis_dungeon_and_fight:tomato",
+    "yumis_dungeon_and_fight:onion"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:hamburger",
+    "count": 1
+  }
+}

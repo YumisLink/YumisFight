@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "yumis_dungeon_and_fight:cooked_bacon",
+    "yumis_dungeon_and_fight:cabbage",
+    "yumis_dungeon_and_fight:tomato"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:bacon_sandwich",
+    "count": 1
+  }
+}

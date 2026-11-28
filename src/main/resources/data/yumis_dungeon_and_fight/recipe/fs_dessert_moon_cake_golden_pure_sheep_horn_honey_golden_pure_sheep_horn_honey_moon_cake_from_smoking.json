@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "yumis_dungeon_and_fight:raw_golden_pure_sheep_horn_honey_moon_cake",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "result": {
+    "id": "yumis_dungeon_and_fight:golden_pure_sheep_horn_honey_moon_cake",
+    "count": 1
+  }
+}

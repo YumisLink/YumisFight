@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:cooked_mutton",
+    "yumis_dungeon_and_fight:cabbage",
+    "yumis_dungeon_and_fight:onion"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:mutton_wrap",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "yumis_dungeon_and_fight:fried_egg",
+    "yumis_dungeon_and_fight:fried_egg"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:egg_sandwich",
+    "count": 1
+  }
+}

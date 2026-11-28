@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bOb",
+    "xax",
+    "#O#"
+  ],
+  "key": {
+    "#": "minecraft:wheat",
+    "a": "minecraft:egg",
+    "x": "minecraft:sugar",
+    "O": "yumis_dungeon_and_fight:litchi_slice",
+    "b": "minecraft:milk_bucket"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:litchi_cake",
+    "count": 1
+  }
+}

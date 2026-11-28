@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "yumis_dungeon_and_fight:block/tatami_mat_half"
+    },
+    "facing=south": {
+      "model": "yumis_dungeon_and_fight:block/tatami_mat_half",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "yumis_dungeon_and_fight:block/tatami_mat_half",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "yumis_dungeon_and_fight:block/tatami_mat_half",
+      "y": 90
+    }
+  }
+}

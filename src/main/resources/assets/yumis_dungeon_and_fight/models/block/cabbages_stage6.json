@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "yumis_dungeon_and_fight:block/cabbages_stage6"
+  }
+}

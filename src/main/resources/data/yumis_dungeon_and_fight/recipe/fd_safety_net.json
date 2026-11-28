@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rr",
+    "rr"
+  ],
+  "key": {
+    "r": "yumis_dungeon_and_fight:rope"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:safety_net",
+    "count": 1
+  }
+}

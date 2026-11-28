@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:milk_bucket",
+    "minecraft:snowball",
+    "yumis_dungeon_and_fight:mango_block"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:mango_milk_ice_cream",
+    "count": 1
+  }
+}

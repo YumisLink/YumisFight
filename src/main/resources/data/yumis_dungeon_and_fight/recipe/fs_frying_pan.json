@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "a#a",
+    "#b#",
+    " c "
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "a": "minecraft:iron_nugget",
+    "b": "minecraft:copper_ingot",
+    "c": "minecraft:oak_log"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:frying_pan",
+    "count": 1
+  }
+}

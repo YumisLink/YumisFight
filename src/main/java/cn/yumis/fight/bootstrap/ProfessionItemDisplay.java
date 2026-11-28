@@ -42,6 +42,11 @@ public final class ProfessionItemDisplay {
             var rarity=Rarity.valueOf(tier.name());result.put(id,rarity);
             String bottle=AlchemyPotions.bottleFor(id);if(!bottle.equals(AlchemyPotions.BOTTLE_GLASS))result.put(bottle,rarity);
         });
+        for(String id:cn.yumis.fight.modules.professions.platform.KitchenContent.ALL_FOOD_IDS)result.put(id,Rarity.COMMON);
+        for(String id:cn.yumis.fight.modules.professions.platform.KitchenContent.ALL_FEAST_IDS)result.put(id,Rarity.MYTHIC);
+        for(String id:cn.yumis.fight.modules.professions.platform.KitchenContent.ALL_CAKE_IDS)result.put(id,Rarity.MYTHIC);
+        for(String id:cn.yumis.fight.modules.professions.platform.KitchenContent.ALL_SATISFIED_FOOD_IDS)result.put(id,Rarity.MYTHIC);
+        for(String id:cn.yumis.fight.modules.professions.platform.KitchenContent.ALL_CAKE_SLICE_IDS)result.put(id,Rarity.MYTHIC);
         return Collections.unmodifiableMap(result);
     }
     public static Rarity rarity(String id){return GRADES.get(id);}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iii",
+    "B B",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "C": "minecraft:campfire",
+    "i": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:stove",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:kelp_roll_slice",
+    "yumis_dungeon_and_fight:kelp_roll_slice",
+    "yumis_dungeon_and_fight:kelp_roll_slice",
+    "yumis_dungeon_and_fight:salmon_roll",
+    "yumis_dungeon_and_fight:salmon_roll",
+    "yumis_dungeon_and_fight:salmon_roll",
+    "yumis_dungeon_and_fight:cod_roll",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:cod_roll"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:rice_roll_medley_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aca",
+    "aba",
+    "#a#"
+  ],
+  "key": {
+    "#": "minecraft:smooth_quartz_stairs",
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:light_blue_dye",
+    "c": "minecraft:glass"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:popsicle_machine",
+    "count": 1
+  }
+}

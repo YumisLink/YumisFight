@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bOb",
+    "xax",
+    "#O#"
+  ],
+  "key": {
+    "#": "minecraft:wheat",
+    "a": "minecraft:egg",
+    "x": "minecraft:sugar",
+    "O": "yumis_dungeon_and_fight:red_bayberry",
+    "b": "minecraft:milk_bucket"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:red_bayberry_cake",
+    "count": 1
+  }
+}

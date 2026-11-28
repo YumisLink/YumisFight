@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:apple",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:sweet_berries",
+    "minecraft:sweet_berries",
+    "yumis_dungeon_and_fight:pumpkin_slice",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:fruit_salad",
+    "count": 1
+  }
+}

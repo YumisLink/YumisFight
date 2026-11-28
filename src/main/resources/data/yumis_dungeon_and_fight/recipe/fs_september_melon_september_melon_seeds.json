@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " a ",
+    "a#a",
+    " a "
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:september_melon",
+    "a": "minecraft:oak_fence"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:september_melon_seeds",
+    "count": 1
+  }
+}

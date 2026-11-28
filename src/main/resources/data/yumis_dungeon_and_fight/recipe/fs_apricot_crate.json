@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:apricot"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:apricot_crate",
+    "count": 1
+  }
+}

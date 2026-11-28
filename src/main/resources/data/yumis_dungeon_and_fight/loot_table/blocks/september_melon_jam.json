@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "yumis_dungeon_and_fight:september_melon_jam",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "yumis_dungeon_and_fight:september_melon_jam",
+              "properties": {
+                "servings": "4"
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

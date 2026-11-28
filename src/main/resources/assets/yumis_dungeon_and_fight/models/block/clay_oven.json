@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "side": "yumis_dungeon_and_fight:block/dirt_bricks",
+    "front": "yumis_dungeon_and_fight:block/dirt_bricks_fire",
+    "bottom": "yumis_dungeon_and_fight:block/dirt_bricks",
+    "top": "yumis_dungeon_and_fight:block/polished_granite"
+  }
+}

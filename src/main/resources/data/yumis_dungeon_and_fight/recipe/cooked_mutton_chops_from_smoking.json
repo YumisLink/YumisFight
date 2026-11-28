@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "yumis_dungeon_and_fight:mutton_chops",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "result": {
+    "id": "yumis_dungeon_and_fight:cooked_mutton_chops",
+    "count": 1
+  }
+}

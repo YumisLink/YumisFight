@@ -1,0 +1,10 @@
+{
+  "parent": "yumis_dungeon_and_fight:block/pie_slice3",
+  "textures": {
+    "particle": "yumis_dungeon_and_fight:block/maythorn_pie_top",
+    "bottom": "yumis_dungeon_and_fight:block/maythorn_pie_bottom",
+    "inner": "yumis_dungeon_and_fight:block/maythorn_pie_inner",
+    "side": "yumis_dungeon_and_fight:block/maythorn_pie_side",
+    "top": "yumis_dungeon_and_fight:block/maythorn_pie_top"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "yumis_dungeon_and_fight:raw_hamimelon_moon_cake",
+  "experience": 0.35,
+  "cookingtime": 200,
+  "result": {
+    "id": "yumis_dungeon_and_fight:hamimelon_moon_cake",
+    "count": 1
+  }
+}

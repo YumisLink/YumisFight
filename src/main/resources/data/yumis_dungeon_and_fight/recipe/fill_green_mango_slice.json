@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:mango_block",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:green_mango_slice",
+    "count": 1
+  }
+}

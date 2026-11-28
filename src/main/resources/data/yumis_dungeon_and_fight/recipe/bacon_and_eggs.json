@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:cooked_bacon",
+    "yumis_dungeon_and_fight:cooked_bacon",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:fried_egg",
+    "yumis_dungeon_and_fight:fried_egg"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:bacon_and_eggs",
+    "count": 1
+  }
+}

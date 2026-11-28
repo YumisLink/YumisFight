@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aca",
+    "aba",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:quartz_block",
+    "a": "minecraft:iron_ingot",
+    "b": "yumis_dungeon_and_fight:iron_fruit_knife",
+    "c": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:juicer",
+    "count": 1
+  }
+}

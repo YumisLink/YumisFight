@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "yumis_dungeon_and_fight:diamond_knife",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "yumis_dungeon_and_fight:netherite_knife",
+    "count": 1
+  }
+}

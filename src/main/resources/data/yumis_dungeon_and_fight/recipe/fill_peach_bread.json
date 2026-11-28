@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "yumis_dungeon_and_fight:peach_block"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:peach_bread",
+    "count": 1
+  }
+}

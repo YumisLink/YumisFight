@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:crimson_trapdoor",
+    "_": "minecraft:crimson_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:crimson_cabinet",
+    "count": 1
+  }
+}

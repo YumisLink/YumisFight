@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "yumis_dungeon_and_fight:block/chinese_pear_leaved_leaves"
+  },
+  "render_type": "minecraft:cutout_mipped"
+}

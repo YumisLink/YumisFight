@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "yumis_dungeon_and_fight:ham",
+  "experience": 0.35,
+  "cookingtime": 200,
+  "result": {
+    "id": "yumis_dungeon_and_fight:smoked_ham",
+    "count": 1
+  }
+}

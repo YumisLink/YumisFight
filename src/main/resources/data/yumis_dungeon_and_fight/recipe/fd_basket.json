@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "b b",
+    "# #",
+    "b#b"
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:canvas",
+    "b": "minecraft:bamboo"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:basket",
+    "count": 1
+  }
+}

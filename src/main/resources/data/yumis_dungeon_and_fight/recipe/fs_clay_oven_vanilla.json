@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ccc",
+    "aba",
+    "a#a"
+  ],
+  "key": {
+    "#": "minecraft:water_bucket",
+    "a": "minecraft:dirt",
+    "b": "minecraft:campfire",
+    "c": "minecraft:granite"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:clay_oven",
+    "count": 1
+  }
+}

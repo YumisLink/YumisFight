@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": "yumis_dungeon_and_fight:chicken_cuts",
+  "experience": 0.35,
+  "cookingtime": 600,
+  "result": {
+    "id": "yumis_dungeon_and_fight:cooked_chicken_cuts",
+    "count": 1
+  }
+}

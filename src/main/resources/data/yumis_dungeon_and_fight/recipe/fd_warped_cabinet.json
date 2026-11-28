@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "key": {
+    "D": "minecraft:warped_trapdoor",
+    "_": "minecraft:warped_slab"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:warped_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:september_melon"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:september_melon_crate",
+    "count": 1
+  }
+}

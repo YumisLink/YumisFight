@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:cod_slice",
+    "yumis_dungeon_and_fight:cod_slice",
+    "yumis_dungeon_and_fight:cooked_rice"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:cod_roll",
+    "count": 2
+  }
+}

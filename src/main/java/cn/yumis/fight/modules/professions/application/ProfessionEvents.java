@@ -44,6 +44,8 @@ public final class ProfessionEvents {
         }
     }
     public static void brewed(ServerPlayer player,String potion){var value=event("brew");value.addProperty("item",potion);Network.send(player,"professionEvent",value);}
+    /** 厨具产出（切菜板、烹饪锅）转交本人客户端结算厨师经验。 */
+    public static void cooked(ServerPlayer player,String item){var value=event("cook");value.addProperty("item",item);Network.send(player,"professionEvent",value);}
     private static JsonObject herb(ServerPlayer player,net.minecraft.core.BlockPos pos,net.minecraft.world.level.block.state.BlockState state,ItemStack tool){
         var value=event("herb");value.add("state",state.CODEC.encodeStart(JsonOps.INSTANCE,state).getOrThrow());
         value.addProperty("dimension",player.level().dimension().identifier().toString());

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cbc",
+    "#a#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "a": "minecraft:water_bucket",
+    "b": "minecraft:glass",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:rice_dumpling_pot",
+    "count": 1
+  }
+}

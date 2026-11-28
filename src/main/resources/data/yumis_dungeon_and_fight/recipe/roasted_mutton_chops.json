@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yumis_dungeon_and_fight:cooked_mutton_chops",
+    "minecraft:beetroot",
+    "minecraft:bowl",
+    "yumis_dungeon_and_fight:cooked_rice",
+    "yumis_dungeon_and_fight:tomato"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:roasted_mutton_chops",
+    "count": 1
+  }
+}

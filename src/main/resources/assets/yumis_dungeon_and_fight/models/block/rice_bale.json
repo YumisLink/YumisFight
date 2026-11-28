@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "yumis_dungeon_and_fight:block/rice_bale_top",
+    "side": "yumis_dungeon_and_fight:block/rice_bale_side",
+    "bottom": "yumis_dungeon_and_fight:block/rice_bale_bottom"
+  }
+}

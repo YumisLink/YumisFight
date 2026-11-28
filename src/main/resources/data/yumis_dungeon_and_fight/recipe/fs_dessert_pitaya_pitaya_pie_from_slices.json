@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "yumis_dungeon_and_fight:pitaya_pie_slice"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:pitaya_pie",
+    "count": 1
+  }
+}

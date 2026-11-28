@@ -40,6 +40,8 @@ public final class FightMod {
         cn.yumis.fight.modules.equipment.platform.EquipmentContent.register();
         cn.yumis.fight.modules.professions.platform.ProfessionContent.register();
         cn.yumis.fight.modules.professions.platform.HerbContent.register(bus);
+        cn.yumis.fight.modules.professions.platform.KitchenContent.register(bus);
+        cn.yumis.fight.modules.professions.platform.KitchenEffects.register(bus);
         cn.yumis.fight.modules.economy.platform.CurrencyContent.register();
         cn.yumis.fight.modules.economy.platform.ChestContent.register();
         cn.yumis.fight.modules.economy.platform.ShopContent.register(bus);

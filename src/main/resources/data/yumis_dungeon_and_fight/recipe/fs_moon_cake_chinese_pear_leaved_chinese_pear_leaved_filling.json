@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:wheat",
+    "yumis_dungeon_and_fight:chinese_pear_leaved_slice"
+  ],
+  "result": {
+    "id": "yumis_dungeon_and_fight:chinese_pear_leaved_filling",
+    "count": 1
+  }
+}

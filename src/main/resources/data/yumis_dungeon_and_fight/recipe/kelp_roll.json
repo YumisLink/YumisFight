@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RXR",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:dried_kelp",
+    "R": "yumis_dungeon_and_fight:cooked_rice",
+    "X": "minecraft:carrot"
+  },
+  "result": {
+    "id": "yumis_dungeon_and_fight:kelp_roll",
+    "count": 1
+  }
+}
